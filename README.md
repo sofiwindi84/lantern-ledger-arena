@@ -5,11 +5,11 @@ sealed-bid delivery orders, and every duel can be replayed order by order
 from its seed. Static files only — no build step, no network, no accounts,
 no real money. Points are points.
 
-[![make.fun](https://img.shields.io/badge/make.fun-BotArena-ffb340)](https://make.fun/c/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
-[![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![offline](https://img.shields.io/badge/runs-offline-2fd6c4)](game/index.html)
+[![make.fun bounty](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![rank](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/sofiwindi84/lantern-ledger-arena/rank.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
+[![reward](https://make.fun/badge/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b/sofiwindi84/lantern-ledger-arena/reward.svg)](https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b?utm_source=github&utm_medium=readme&utm_campaign=u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b)
 
-Bounty: https://make.fun/c/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b
+Bounty: https://make.fun/bounty/u-freigeist-build-botarena-a-replayable-duel-arena-99ce2e6b
 
 ## Open the app
 
